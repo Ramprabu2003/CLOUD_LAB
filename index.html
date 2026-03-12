@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing Interactive Hub</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Cloud Computing Hub</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#demo">Interactive Demo</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home">
+        <div class="hero">
+            <h2>Explore Cloud Computing</h2>
+            <p>Interactive animations and cloud service simulations</p>
+            <button id="cloudBtn">Launch Cloud Simulation</button>
+            <button id="modalBtn">Cloud Benefits</button>
+        </div>
+    </section>
+    <section id="services">
+        <h2>Cloud Services</h2>
+        <div class="services-grid">
+            <div class="service-card" id="iaas">
+                <h3>IaaS</h3>
+                <p>Infrastructure as a Service</p>
+                <button class="service-btn">Explore</button>
+            </div>
+            <div class="service-card" id="paas">
+                <h3>PaaS</h3>
+                <p>Platform as a Service</p>
+                <button class="service-btn">Explore</button>
+            </div>
+            <div class="service-card" id="saas">
+                <h3>SaaS</h3>
+                <p>Software as a Service</p>
+                <button class="service-btn">Explore</button>
+            </div>
+        </div>
+    </section>
+    <section id="demo">
+        <h2>Interactive Cloud Demo</h2>
+        <div class="demo-container">
+            <div class="cloud-server" id="server1">Server 1</div>
+            <div class="cloud-server" id="server2">Server 2</div>
+            <div class="cloud-server" id="server3">Server 3</div>
+        </div>
+        <div class="controls">
+            <button id="scaleBtn">Scale Resources</button>
+            <button id="loadBtn">Simulate Load</button>
+            <div class="load-indicator">Load: <span id="loadLevel">0%</span></div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Get Cloud Consulting</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <select id="serviceType">
+                <option value="">Select Service</option>
+                <option value="iaas">IaaS Migration</option>
+                <option value="paas">PaaS Development</option>
+                <option value="saas">SaaS Integration</option>
+            </select>
+            <textarea placeholder="Describe your cloud needs"></textarea>
+            <button type="submit">Request Consultation</button>
+        </form>
+    </section>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Cloud Computing Benefits</h2>
+            <ul>
+                <li>Scalability on demand</li>
+                <li>Cost efficiency</li>
+                <li>High availability</li>
+                <li>Security and compliance</li>
+                <li>Global reach</li>
+            </ul>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
